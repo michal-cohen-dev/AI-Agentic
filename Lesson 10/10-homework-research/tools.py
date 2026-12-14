@@ -6,20 +6,20 @@
 from langchain.tools import tool
 
 MAX_SCRAPE_CHARS = 400  # בלי חיתוך, דף אחד שווה אלפי טוקנים בהיסטוריה לכל ההמשך (Context Rot)
-
 RESULTS = [
-    {"title": "מדריך: סוכני AI ב-2026", "url": "https://example.com/ai-agents-2026",
-     "snippet": "סקירה של יותר מ-40 מסגרות לבניית סוכנים."},
-    {"title": "השוואה: LangChain מול LangGraph", "url": "https://example.com/langchain-vs-langgraph",
-     "snippet": "מתי עוטפים בלולאה מוכנה, ומתי בונים גרף."},
-    {"title": "מהו Agent Harness", "url": "https://example.com/agent-harness",
-     "snippet": "הכול חוץ מהמודל: לולאה, כלים, הקשר, בקרה."},
+    {"title": "ספריות עירוניות בישראל: סקירה", "url": "https://example.com/israel-libraries",
+     "snippet": "מספר הסניפים, שעות פתיחה ומנויים."},
+    {"title": "ספרייה דיגיטלית: השאלת ספרים מהבית", "url": "https://example.com/digital-lending",
+     "snippet": "איך משאילים ספר אלקטרוני באפליקציה."},
+    {"title": "קנסות איחור: מה נהוג", "url": "https://example.com/late-fees",
+     "snippet": "השוואה בין ספריות לגבי קנסות וביטולם."},
 ]
 
 _BODY = (
-    "סוכן הוא מודל שמנהל לולאה של חשיבה, פעולה ותצפית. "
-    "המסגרות הנפוצות כוללות LangChain, LangGraph, LlamaIndex ועוד עשרות אחרות. "
+    "ספרייה עירונית מציעה השאלת ספרים, מנויים ופעילויות לקהילה. "
+    "רוב הספריות מאפשרות הארכת השאלה אחת, ויש הבדלים בקנסות האיחור. "
 )
+
 PAGES = {r["url"]: f"{r['title']}. " + _BODY * 12 for r in RESULTS}
 
 

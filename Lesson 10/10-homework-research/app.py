@@ -26,13 +26,13 @@ def reset():
 
 
 with gr.Blocks(
-    title="שיעור 10",
+    title="שיעורי בית 10",
     css=".gradio-container { direction: rtl; } footer { display: none !important; }",
 ) as demo:
-    gr.Markdown("שיעור 10 — שיחה ברצף. רואות מה נשמר, מה המודל קיבל, וכמה זה גדל.")
+    gr.Markdown("שיעורי בית 10 — שיחה ברצף. רואות מה נשמר, מה המודל קיבל, וכמה זה גדל.")
     text = gr.Textbox(label="הודעה", value=EXAMPLE_TEXT, lines=2)
     gr.Examples(
-        label="תסריט שיחה — שולחות לפי הסדר, באותו מצב",
+        label="תסריט שיחה על ספריות — שולחות לפי הסדר, באותו מצב",
         examples=[[item] for item in EXAMPLES],
         inputs=[text],
     )
